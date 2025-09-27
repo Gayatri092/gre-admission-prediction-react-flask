@@ -1,0 +1,72 @@
+/* Container to center form and limit width */
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  background: linear-gradient(135deg, #f8faff, #dbe9ff);
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 77, 255, 0.15);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #0e214f;
+}
+
+/* Form header */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #26418f;
+  font-weight: 700;
+}
+
+/* Labels */
+label {
+  display: block;
+  font-weight: 600;
+  margin-top: 20px;
+  margin-bottom: 8px;
+  color: #163172;
+}
+
+/* Input fields */
+input[type="number"] {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid #4a8cff;
+  border-radius: 8px;
+  transition: 0.3s;
+  font-size: 16px;
+  outline: none;
+}
+
+input[type="number"]:focus {
+  border-color: #2051d2;
+  box-shadow: 0 0 10px #6e97ff99;
+}
+
+/* Submit button */
+button {
+  width: 100%;
+  margin-top: 30px;
+  padding: 15px;
+  background-color: #2051d2;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 18px;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+button:hover {
+  background-color: #113baf;
+}
+
+/* Prediction result */
+.result {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a3d95;
+}
